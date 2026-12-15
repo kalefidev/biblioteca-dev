@@ -1,1731 +1,1731 @@
 {
   "aider": {
-    "stars": 50391,
+    "stars": 50474,
     "version": "v0.86.0",
     "lastCommit": "2026-05-22T14:02:20Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:17.929Z"
+    "updatedAt": "2026-12-15T02:02:18.471Z"
   },
   "alacritty": {
-    "stars": 66541,
+    "stars": 66470,
     "version": "v0.17.0",
-    "lastCommit": "2026-12-06T22:37:46Z",
+    "lastCommit": "2026-12-10T19:02:47Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:34.960Z"
+    "updatedAt": "2026-12-15T02:00:23.495Z"
   },
   "alembic": {
-    "stars": 4498,
+    "stars": 4506,
     "version": "rel_1_20_1",
-    "lastCommit": "2026-12-02T19:40:39Z",
+    "lastCommit": "2026-12-11T22:43:46Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:45.132Z"
+    "updatedAt": "2026-12-15T02:01:46.608Z"
   },
   "alpinejs": {
-    "stars": 32062,
+    "stars": 32060,
     "version": "3.17.6",
     "lastCommit": "2026-12-01T13:35:20Z",
-    "weeklyDownloads": 1319129,
-    "updatedAt": "2026-12-07T19:49:51.106Z"
+    "weeklyDownloads": 1196430,
+    "updatedAt": "2026-12-15T02:00:42.876Z"
   },
   "angular": {
-    "stars": 101755,
-    "version": "22.3.2",
-    "lastCommit": "2026-12-07T19:06:21Z",
-    "weeklyDownloads": 9144528,
-    "updatedAt": "2026-12-07T19:49:49.064Z"
+    "stars": 101556,
+    "version": "22.3.3",
+    "lastCommit": "2026-12-15T00:55:15Z",
+    "weeklyDownloads": 9184033,
+    "updatedAt": "2026-12-15T02:00:40.526Z"
   },
   "ansible": {
-    "stars": 71798,
+    "stars": 71732,
     "version": "v2.22.1",
-    "lastCommit": "2026-12-04T16:34:38Z",
+    "lastCommit": "2026-12-11T15:07:19Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:50.715Z"
+    "updatedAt": "2026-12-15T02:01:52.434Z"
   },
   "apollo-server": {
-    "stars": 13955,
-    "version": "5.5.4",
-    "lastCommit": "2026-12-06T18:55:56Z",
-    "weeklyDownloads": 4405621,
-    "updatedAt": "2026-12-07T19:50:33.978Z"
+    "stars": 13957,
+    "version": "6.0.0",
+    "lastCommit": "2026-12-15T00:48:04Z",
+    "weeklyDownloads": 4528671,
+    "updatedAt": "2026-12-15T02:01:34.042Z"
   },
   "argo-cd": {
-    "stars": 24773,
-    "version": "v3.6.4",
-    "lastCommit": "2026-12-07T17:22:59Z",
+    "stars": 24815,
+    "version": "v3.6.6",
+    "lastCommit": "2026-12-14T23:47:01Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:50.236Z"
+    "updatedAt": "2026-12-15T02:01:52.091Z"
   },
   "aspnet-core": {
-    "stars": 38566,
-    "version": "v10.0.15",
-    "lastCommit": "2026-12-07T18:55:25Z",
+    "stars": 38571,
+    "version": "v10.0.16",
+    "lastCommit": "2026-12-14T23:04:45Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:22.244Z"
+    "updatedAt": "2026-12-15T02:01:21.180Z"
   },
   "astro": {
-    "stars": 64597,
-    "version": "7.4.14",
-    "lastCommit": "2026-12-07T19:16:08Z",
-    "weeklyDownloads": 13455666,
-    "updatedAt": "2026-12-07T19:49:47.638Z"
+    "stars": 64599,
+    "version": "7.5.1",
+    "lastCommit": "2026-12-14T22:48:13Z",
+    "weeklyDownloads": 13759297,
+    "updatedAt": "2026-12-15T02:00:38.810Z"
   },
   "authjs": {
-    "stars": 28390,
+    "stars": 28389,
     "version": "4.24.15",
     "lastCommit": "2026-07-22T19:42:19Z",
-    "weeklyDownloads": 9199460,
-    "updatedAt": "2026-12-07T19:50:24.447Z"
+    "weeklyDownloads": 9225513,
+    "updatedAt": "2026-12-15T02:01:23.572Z"
   },
   "axe-core": {
-    "stars": 7991,
+    "stars": 8023,
     "version": "4.14.1",
-    "lastCommit": "2026-12-07T18:29:20Z",
-    "weeklyDownloads": 126636894,
-    "updatedAt": "2026-12-07T19:51:13.020Z"
+    "lastCommit": "2026-12-15T00:34:54Z",
+    "weeklyDownloads": 128042949,
+    "updatedAt": "2026-12-15T02:02:13.308Z"
   },
   "axum": {
-    "stars": 28227,
+    "stars": 28225,
     "version": "axum-v0.8.9",
-    "lastCommit": "2026-12-07T12:04:42Z",
+    "lastCommit": "2026-12-14T10:38:10Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:22.904Z"
+    "updatedAt": "2026-12-15T02:01:21.864Z"
   },
   "bat": {
-    "stars": 61874,
+    "stars": 61793,
     "version": "v0.27.0",
-    "lastCommit": "2026-12-07T18:44:53Z",
+    "lastCommit": "2026-12-14T18:50:13Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:29.706Z"
+    "updatedAt": "2026-12-15T02:02:30.746Z"
   },
   "biome": {
-    "stars": 26401,
-    "version": "2.6.10",
-    "lastCommit": "2026-12-07T18:40:18Z",
-    "weeklyDownloads": 31330733,
-    "updatedAt": "2026-12-07T19:50:59.933Z"
+    "stars": 26368,
+    "version": "2.6.11",
+    "lastCommit": "2026-12-15T02:01:26Z",
+    "weeklyDownloads": 32270677,
+    "updatedAt": "2026-12-15T02:01:59.937Z"
   },
   "bitwarden": {
-    "stars": 14400,
-    "version": "cli-v2026.11.1",
-    "lastCommit": "2026-12-07T19:44:54Z",
+    "stars": 14442,
+    "version": "web-v2026.11.3",
+    "lastCommit": "2026-12-15T02:01:29Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:28.274Z"
+    "updatedAt": "2026-12-15T02:02:29.085Z"
   },
   "bootstrap": {
-    "stars": 175153,
+    "stars": 175195,
     "version": "5.3.9",
-    "lastCommit": "2026-12-07T19:29:42Z",
-    "weeklyDownloads": 8611180,
-    "updatedAt": "2026-12-07T19:49:54.717Z"
+    "lastCommit": "2026-12-14T10:01:27Z",
+    "weeklyDownloads": 8707902,
+    "updatedAt": "2026-12-15T02:00:46.941Z"
   },
   "bruno": {
-    "stars": 48771,
+    "stars": 48882,
     "version": "v4.4.0",
-    "lastCommit": "2026-12-07T17:54:04Z",
+    "lastCommit": "2026-12-14T15:44:00Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:30.290Z"
+    "updatedAt": "2026-12-15T02:02:31.453Z"
   },
   "bullmq": {
-    "stars": 9657,
-    "version": "6.7.13",
-    "lastCommit": "2026-12-07T15:51:56Z",
-    "weeklyDownloads": 14938774,
-    "updatedAt": "2026-12-07T19:50:26.132Z"
+    "stars": 9677,
+    "version": "6.7.14",
+    "lastCommit": "2026-12-15T00:19:29Z",
+    "weeklyDownloads": 15287174,
+    "updatedAt": "2026-12-15T02:01:25.511Z"
   },
   "bun": {
-    "stars": 97360,
+    "stars": 97302,
     "version": "bun-v1.4.5",
-    "lastCommit": "2026-12-07T19:44:22Z",
+    "lastCommit": "2026-12-15T01:56:46Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:12.102Z"
+    "updatedAt": "2026-12-15T02:01:13.680Z"
   },
   "caddy": {
-    "stars": 80080,
+    "stars": 80122,
     "version": "v2.11.9",
     "lastCommit": "2026-12-02T16:22:22Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:49.254Z"
+    "updatedAt": "2026-12-15T02:01:51.037Z"
   },
   "cassandra": {
-    "stars": 10187,
+    "stars": 10180,
     "version": null,
-    "lastCommit": "2026-12-07T16:46:12Z",
+    "lastCommit": "2026-12-15T00:44:51Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:41.988Z"
+    "updatedAt": "2026-12-15T02:01:42.739Z"
   },
   "chakra-ui": {
-    "stars": 40779,
+    "stars": 40797,
     "version": "3.38.0",
-    "lastCommit": "2026-12-07T03:00:01Z",
-    "weeklyDownloads": 2429039,
-    "updatedAt": "2026-12-07T19:49:54.415Z"
+    "lastCommit": "2026-12-14T12:12:07Z",
+    "weeklyDownloads": 2566033,
+    "updatedAt": "2026-12-15T02:00:46.660Z"
   },
   "changesets": {
-    "stars": 12606,
-    "version": "3.1.0",
-    "lastCommit": "2026-12-07T18:36:50Z",
-    "weeklyDownloads": 9357065,
-    "updatedAt": "2026-12-07T19:49:43.715Z"
+    "stars": 12621,
+    "version": "3.2.0",
+    "lastCommit": "2026-12-13T15:54:10Z",
+    "weeklyDownloads": 9374496,
+    "updatedAt": "2026-12-15T02:00:34.230Z"
   },
   "chartjs": {
-    "stars": 67867,
+    "stars": 67868,
     "version": "4.6.3",
-    "lastCommit": "2026-12-06T18:07:34Z",
-    "weeklyDownloads": 18961470,
-    "updatedAt": "2026-12-07T19:50:08.148Z"
+    "lastCommit": "2026-12-12T02:21:38Z",
+    "weeklyDownloads": 19521316,
+    "updatedAt": "2026-12-15T02:01:09.535Z"
   },
   "chroma": {
-    "stars": 29842,
+    "stars": 29883,
     "version": "3.5.0",
-    "lastCommit": "2026-12-04T21:09:34Z",
-    "weeklyDownloads": 295317,
-    "updatedAt": "2026-12-07T19:50:43.666Z"
+    "lastCommit": "2026-12-11T21:11:13Z",
+    "weeklyDownloads": 289950,
+    "updatedAt": "2026-12-15T02:01:44.859Z"
   },
   "claude-code": {
-    "stars": 158424,
-    "version": "2.1.337",
-    "lastCommit": "2026-12-07T17:48:57Z",
-    "weeklyDownloads": 13868024,
-    "updatedAt": "2026-12-07T19:51:17.408Z"
+    "stars": 159294,
+    "version": "2.1.347",
+    "lastCommit": "2026-12-15T00:05:09Z",
+    "weeklyDownloads": 12169028,
+    "updatedAt": "2026-12-15T02:02:17.738Z"
   },
   "clickhouse": {
-    "stars": 51433,
-    "version": "v26.9.49.6-stable",
-    "lastCommit": "2026-12-07T19:50:26Z",
+    "stars": 51518,
+    "version": "v26.9.56.21-stable",
+    "lastCommit": "2026-12-15T01:59:09Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:40.234Z"
+    "updatedAt": "2026-12-15T02:01:40.738Z"
   },
   "cline": {
-    "stars": 72103,
+    "stars": 72254,
     "version": "v4.1.28",
-    "lastCommit": "2026-12-07T05:14:20Z",
+    "lastCommit": "2026-12-13T10:31:22Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:18.245Z"
+    "updatedAt": "2026-12-15T02:02:18.830Z"
   },
   "code-server": {
-    "stars": 80042,
-    "version": "v4.149.0",
-    "lastCommit": "2026-12-06T22:34:20Z",
+    "stars": 80083,
+    "version": "v4.150.0",
+    "lastCommit": "2026-12-15T00:37:26Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:38.283Z"
+    "updatedAt": "2026-12-15T02:00:27.801Z"
   },
   "codex-cli": {
-    "stars": 137541,
-    "version": "rust-v0.174.0",
-    "lastCommit": "2026-12-07T19:40:39Z",
+    "stars": 138502,
+    "version": "rust-v0.177.4",
+    "lastCommit": "2026-12-15T02:01:55Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:18.936Z"
+    "updatedAt": "2026-12-15T02:02:19.526Z"
   },
   "commitizen": {
-    "stars": 17503,
-    "version": "6.0.0",
-    "lastCommit": "2026-12-07T05:02:25Z",
-    "weeklyDownloads": 2391609,
-    "updatedAt": "2026-12-07T19:49:42.949Z"
+    "stars": 17501,
+    "version": "6.1.0",
+    "lastCommit": "2026-12-14T16:56:00Z",
+    "weeklyDownloads": 2500288,
+    "updatedAt": "2026-12-15T02:00:33.538Z"
   },
   "commitlint": {
-    "stars": 18861,
+    "stars": 18867,
     "version": "21.3.0",
-    "lastCommit": "2026-12-07T09:16:52Z",
-    "weeklyDownloads": 17511427,
-    "updatedAt": "2026-12-07T19:49:42.630Z"
+    "lastCommit": "2026-12-15T01:29:05Z",
+    "weeklyDownloads": 17400233,
+    "updatedAt": "2026-12-15T02:00:33.230Z"
   },
   "continue": {
-    "stars": 36634,
+    "stars": 36678,
     "version": "v2.0.0-vscode",
-    "lastCommit": "2026-12-03T22:30:19Z",
+    "lastCommit": "2026-12-09T10:05:43Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:18.528Z"
+    "updatedAt": "2026-12-15T02:02:19.187Z"
   },
   "coolify": {
-    "stars": 68008,
-    "version": "v4.7.10",
-    "lastCommit": "2026-12-07T14:28:11Z",
+    "stars": 68312,
+    "version": "v4.7.11",
+    "lastCommit": "2026-12-14T22:43:28Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:54.972Z"
+    "updatedAt": "2026-12-15T02:01:57.331Z"
   },
   "couchdb": {
-    "stars": 7023,
+    "stars": 7024,
     "version": null,
-    "lastCommit": "2026-12-07T16:37:43Z",
+    "lastCommit": "2026-12-15T00:12:32Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:47.158Z"
+    "updatedAt": "2026-12-15T02:01:48.817Z"
   },
   "cypress": {
-    "stars": 51087,
-    "version": "16.5.0",
-    "lastCommit": "2026-12-07T19:10:33Z",
-    "weeklyDownloads": 7957281,
-    "updatedAt": "2026-12-07T19:50:59.109Z"
+    "stars": 51068,
+    "version": "16.5.1",
+    "lastCommit": "2026-12-14T23:59:49Z",
+    "weeklyDownloads": 7870800,
+    "updatedAt": "2026-12-15T02:01:58.939Z"
   },
   "d3": {
-    "stars": 114090,
+    "stars": 114138,
     "version": "7.9.2",
-    "lastCommit": "2026-11-23T23:23:19Z",
-    "weeklyDownloads": 38050636,
-    "updatedAt": "2026-12-07T19:50:07.866Z"
+    "lastCommit": "2026-12-12T15:56:38Z",
+    "weeklyDownloads": 38146227,
+    "updatedAt": "2026-12-15T02:01:06.384Z"
   },
   "dbeaver": {
-    "stars": 52640,
+    "stars": 52702,
     "version": "26.3.0",
-    "lastCommit": "2026-12-07T18:08:56Z",
+    "lastCommit": "2026-12-14T22:37:14Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:39.318Z"
+    "updatedAt": "2026-12-15T02:01:39.697Z"
   },
   "dbt": {
-    "stars": 14264,
+    "stars": 14288,
     "version": "v2.0.15",
-    "lastCommit": "2026-12-07T19:35:51Z",
+    "lastCommit": "2026-12-15T01:35:50Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:46.226Z"
+    "updatedAt": "2026-12-15T02:01:47.882Z"
   },
   "delta": {
-    "stars": 33133,
+    "stars": 33045,
     "version": "0.23.0",
-    "lastCommit": "2026-12-07T04:03:22Z",
+    "lastCommit": "2026-12-14T17:10:49Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:41.327Z"
+    "updatedAt": "2026-12-15T02:00:31.464Z"
   },
   "deno": {
-    "stars": 109150,
-    "version": "v2.9.8",
-    "lastCommit": "2026-12-07T18:37:32Z",
+    "stars": 109126,
+    "version": "v2.9.9",
+    "lastCommit": "2026-12-11T09:01:47Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:17.334Z"
+    "updatedAt": "2026-12-15T02:01:18.810Z"
   },
   "difftastic": {
-    "stars": 26402,
+    "stars": 26379,
     "version": "0.72.0",
     "lastCommit": "2026-12-03T12:01:35Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:41.645Z"
+    "updatedAt": "2026-12-15T02:00:31.794Z"
   },
   "django": {
-    "stars": 91331,
+    "stars": 91326,
     "version": null,
-    "lastCommit": "2026-12-07T19:17:48Z",
+    "lastCommit": "2026-12-14T22:11:15Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:12.776Z"
+    "updatedAt": "2026-12-15T02:01:14.277Z"
   },
   "docker": {
-    "stars": 72368,
-    "version": "docker-v29.10.1",
-    "lastCommit": "2026-12-07T19:39:00Z",
+    "stars": 72382,
+    "version": "docker-v29.10.2",
+    "lastCommit": "2026-12-14T17:49:37Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:47.405Z"
+    "updatedAt": "2026-12-15T02:01:49.137Z"
   },
   "docker-compose": {
-    "stars": 39307,
+    "stars": 39231,
     "version": "v5.8.1",
-    "lastCommit": "2026-12-07T14:55:30Z",
+    "lastCommit": "2026-12-14T15:18:01Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:53.024Z"
+    "updatedAt": "2026-12-15T02:01:55.072Z"
   },
   "doom-emacs": {
-    "stars": 22857,
+    "stars": 22861,
     "version": null,
-    "lastCommit": "2026-12-05T04:32:08Z",
+    "lastCommit": "2026-12-12T21:52:58Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:34.407Z"
+    "updatedAt": "2026-12-15T02:00:22.860Z"
   },
   "dprint": {
-    "stars": 4153,
-    "version": "0.66.2",
-    "lastCommit": "2026-12-06T22:39:38Z",
+    "stars": 4161,
+    "version": "0.67.1",
+    "lastCommit": "2026-12-14T19:18:21Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:17.127Z"
+    "updatedAt": "2026-12-15T02:02:17.416Z"
   },
   "drizzle-orm": {
-    "stars": 36621,
+    "stars": 36535,
     "version": "0.45.4",
-    "lastCommit": "2026-12-07T19:38:25Z",
-    "weeklyDownloads": 52978055,
-    "updatedAt": "2026-12-07T19:50:39.031Z"
+    "lastCommit": "2026-12-15T01:52:05Z",
+    "weeklyDownloads": 54639656,
+    "updatedAt": "2026-12-15T02:01:39.363Z"
   },
   "duckdb": {
-    "stars": 43836,
+    "stars": 43953,
     "version": "v2.0.1",
-    "lastCommit": "2026-12-07T18:28:31Z",
+    "lastCommit": "2026-12-14T18:00:28Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:40.605Z"
+    "updatedAt": "2026-12-15T02:01:41.062Z"
   },
   "eclipse": {
-    "stars": 172,
+    "stars": 175,
     "version": null,
-    "lastCommit": "2026-12-07T16:05:06Z",
+    "lastCommit": "2026-12-14T23:03:11Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:31.720Z"
+    "updatedAt": "2026-12-15T02:00:19.437Z"
   },
   "elysia": {
-    "stars": 19527,
+    "stars": 19486,
     "version": "1.4.32",
-    "lastCommit": "2026-12-06T00:30:53Z",
-    "weeklyDownloads": 2405721,
-    "updatedAt": "2026-12-07T19:50:34.269Z"
+    "lastCommit": "2026-12-10T22:54:14Z",
+    "weeklyDownloads": 2281112,
+    "updatedAt": "2026-12-15T02:01:34.398Z"
   },
   "esbuild": {
-    "stars": 40308,
+    "stars": 40258,
     "version": "0.28.2",
     "lastCommit": "2026-08-09T17:20:12Z",
-    "weeklyDownloads": 464432687,
-    "updatedAt": "2026-12-07T19:49:52.185Z"
+    "weeklyDownloads": 472268576,
+    "updatedAt": "2026-12-15T02:00:44.194Z"
   },
   "eslint": {
-    "stars": 27700,
-    "version": "10.16.0",
-    "lastCommit": "2026-12-07T17:21:11Z",
-    "weeklyDownloads": 223081072,
-    "updatedAt": "2026-12-07T19:50:59.396Z"
+    "stars": 27715,
+    "version": "10.17.0",
+    "lastCommit": "2026-12-14T22:07:16Z",
+    "weeklyDownloads": 225165899,
+    "updatedAt": "2026-12-15T02:01:59.270Z"
   },
   "excalidraw": {
-    "stars": 137056,
+    "stars": 137428,
     "version": "0.18.1",
-    "lastCommit": "2026-12-07T19:38:39Z",
-    "weeklyDownloads": 1975683,
-    "updatedAt": "2026-12-07T19:51:27.682Z"
+    "lastCommit": "2026-12-14T21:15:56Z",
+    "weeklyDownloads": 2007789,
+    "updatedAt": "2026-12-15T02:02:28.347Z"
   },
   "express": {
-    "stars": 69854,
+    "stars": 69707,
     "version": "5.3.0",
     "lastCommit": "2026-12-01T10:19:48Z",
-    "weeklyDownloads": 222762303,
-    "updatedAt": "2026-12-07T19:50:13.042Z"
+    "weeklyDownloads": 226740757,
+    "updatedAt": "2026-12-15T02:01:14.564Z"
   },
   "faker": {
-    "stars": 15576,
+    "stars": 15580,
     "version": "10.6.0",
-    "lastCommit": "2026-12-07T03:37:32Z",
-    "weeklyDownloads": 27856635,
-    "updatedAt": "2026-12-07T19:51:03.167Z"
+    "lastCommit": "2026-12-14T19:58:16Z",
+    "weeklyDownloads": 27857384,
+    "updatedAt": "2026-12-15T02:02:03.378Z"
   },
   "fastapi": {
-    "stars": 105329,
-    "version": "0.165.2",
-    "lastCommit": "2026-12-05T12:53:01Z",
+    "stars": 105397,
+    "version": "0.168.1",
+    "lastCommit": "2026-12-14T18:08:29Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:12.418Z"
+    "updatedAt": "2026-12-15T02:01:13.986Z"
   },
   "fastify": {
-    "stars": 37508,
-    "version": "5.12.8",
-    "lastCommit": "2026-12-07T16:29:15Z",
-    "weeklyDownloads": 25443665,
-    "updatedAt": "2026-12-07T19:50:20.916Z"
+    "stars": 37505,
+    "version": "5.12.9",
+    "lastCommit": "2026-12-14T23:05:20Z",
+    "weeklyDownloads": 25329831,
+    "updatedAt": "2026-12-15T02:01:19.798Z"
   },
   "fish": {
-    "stars": 34691,
+    "stars": 34667,
     "version": "4.9.3",
-    "lastCommit": "2026-12-04T15:56:48Z",
+    "lastCommit": "2026-12-08T01:30:09Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:37.191Z"
+    "updatedAt": "2026-12-15T02:00:26.378Z"
   },
   "flask": {
-    "stars": 74774,
+    "stars": 74632,
     "version": "3.1.3",
     "lastCommit": "2026-10-30T15:05:22Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:17.609Z"
+    "updatedAt": "2026-12-15T02:01:19.115Z"
   },
   "fly-io": {
-    "stars": 1727,
-    "version": "v0.5.28",
-    "lastCommit": "2026-12-07T19:04:43Z",
+    "stars": 1729,
+    "version": "v0.5.34",
+    "lastCommit": "2026-12-15T00:21:39Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:48.613Z"
+    "updatedAt": "2026-12-15T02:01:50.413Z"
   },
   "flyway": {
-    "stars": 10239,
-    "version": "flyway-13.13.0",
-    "lastCommit": "2026-11-19T10:34:23Z",
+    "stars": 10252,
+    "version": "flyway-13.14.0",
+    "lastCommit": "2026-12-10T10:37:56Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:44.793Z"
+    "updatedAt": "2026-12-15T02:01:46.264Z"
   },
   "fzf": {
-    "stars": 84949,
-    "version": "v0.75.0",
-    "lastCommit": "2026-12-01T05:07:35Z",
+    "stars": 84895,
+    "version": "v0.76.0",
+    "lastCommit": "2026-12-14T13:42:02Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:28.863Z"
+    "updatedAt": "2026-12-15T02:02:29.720Z"
   },
   "gemini-cli": {
-    "stars": 109744,
-    "version": "0.72.1",
-    "lastCommit": "2026-12-07T19:49:56Z",
-    "weeklyDownloads": 533388,
-    "updatedAt": "2026-12-07T19:51:19.181Z"
+    "stars": 109975,
+    "version": "0.73.0",
+    "lastCommit": "2026-12-15T01:21:42Z",
+    "weeklyDownloads": 635029,
+    "updatedAt": "2026-12-15T02:02:19.889Z"
   },
   "gh-dash": {
-    "stars": 12807,
+    "stars": 12838,
     "version": "v4.27.0",
-    "lastCommit": "2026-11-30T20:16:50Z",
+    "lastCommit": "2026-12-14T08:05:43Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:44.808Z"
+    "updatedAt": "2026-12-15T02:00:35.580Z"
   },
   "ghostty": {
-    "stars": 65020,
+    "stars": 65155,
     "version": null,
-    "lastCommit": "2026-12-07T19:29:49Z",
+    "lastCommit": "2026-12-14T19:07:35Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:35.855Z"
+    "updatedAt": "2026-12-15T02:00:24.587Z"
   },
   "gin": {
-    "stars": 89745,
+    "stars": 89702,
     "version": "v1.12.0",
-    "lastCommit": "2026-11-28T07:49:37Z",
+    "lastCommit": "2026-12-14T02:25:17Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:22.512Z"
+    "updatedAt": "2026-12-15T02:01:21.542Z"
   },
   "git": {
-    "stars": 64663,
+    "stars": 64764,
     "version": null,
-    "lastCommit": "2026-12-07T17:08:32Z",
+    "lastCommit": "2026-12-14T17:22:24Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:38.883Z"
+    "updatedAt": "2026-12-15T02:00:28.481Z"
   },
   "git-cliff": {
-    "stars": 12463,
+    "stars": 12475,
     "version": "v2.14.2",
     "lastCommit": "2026-12-05T18:55:57Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:44.261Z"
+    "updatedAt": "2026-12-15T02:00:34.919Z"
   },
   "git-lfs": {
-    "stars": 14649,
+    "stars": 14666,
     "version": "v3.8.1",
-    "lastCommit": "2026-12-01T16:05:09Z",
+    "lastCommit": "2026-12-09T05:20:46Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:40.324Z"
+    "updatedAt": "2026-12-15T02:00:30.096Z"
   },
   "gitea": {
-    "stars": 59524,
+    "stars": 59635,
     "version": "v28.4.0",
-    "lastCommit": "2026-12-07T19:21:38Z",
+    "lastCommit": "2026-12-15T01:11:22Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:39.757Z"
+    "updatedAt": "2026-12-15T02:00:29.476Z"
   },
   "github-cli": {
-    "stars": 47584,
-    "version": "v2.106.1",
-    "lastCommit": "2026-12-07T19:14:13Z",
+    "stars": 47552,
+    "version": "v2.107.0",
+    "lastCommit": "2026-12-14T20:15:51Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:39.445Z"
+    "updatedAt": "2026-12-15T02:00:29.146Z"
   },
   "github-desktop": {
-    "stars": 22196,
-    "version": "release-3.7.2",
-    "lastCommit": "2026-12-07T19:47:53Z",
+    "stars": 22235,
+    "version": "release-4.0.0",
+    "lastCommit": "2026-12-14T20:54:52Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:40.573Z"
+    "updatedAt": "2026-12-15T02:00:30.438Z"
   },
   "gitleaks": {
-    "stars": 31631,
+    "stars": 31805,
     "version": "v8.30.1",
-    "lastCommit": "2026-11-25T04:13:57Z",
+    "lastCommit": "2026-12-09T04:11:55Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:45.291Z"
+    "updatedAt": "2026-12-15T02:00:36.251Z"
   },
   "gitui": {
-    "stars": 22707,
+    "stars": 22721,
     "version": "v0.28.1",
     "lastCommit": "2026-10-06T07:08:04Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:41.095Z"
+    "updatedAt": "2026-12-15T02:00:31.153Z"
   },
   "go": {
-    "stars": 139541,
+    "stars": 139452,
     "version": null,
-    "lastCommit": "2026-12-07T19:48:39Z",
+    "lastCommit": "2026-12-15T01:48:29Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:23.603Z"
+    "updatedAt": "2026-12-15T02:01:22.530Z"
   },
   "golangci-lint": {
-    "stars": 19576,
-    "version": "v2.15.0",
-    "lastCommit": "2026-12-06T12:43:51Z",
+    "stars": 19598,
+    "version": "v2.16.0",
+    "lastCommit": "2026-12-14T19:46:02Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:07.768Z"
+    "updatedAt": "2026-12-15T02:02:08.146Z"
   },
   "grafana": {
-    "stars": 78518,
-    "version": "v13.3.2",
-    "lastCommit": "2026-12-07T19:45:54Z",
+    "stars": 78551,
+    "version": "v13.4.0",
+    "lastCommit": "2026-12-15T01:09:37Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:48.276Z"
+    "updatedAt": "2026-12-15T02:01:50.121Z"
   },
   "graphql": {
-    "stars": 20358,
+    "stars": 20359,
     "version": "17.1.0",
-    "lastCommit": "2026-12-04T09:35:40Z",
-    "weeklyDownloads": 78320773,
-    "updatedAt": "2026-12-07T19:50:16.973Z"
+    "lastCommit": "2026-12-14T03:00:20Z",
+    "weeklyDownloads": 79789320,
+    "updatedAt": "2026-12-15T02:01:18.355Z"
   },
   "grpc": {
-    "stars": 45488,
-    "version": "v1.86.0",
-    "lastCommit": "2026-12-07T19:33:21Z",
+    "stars": 45499,
+    "version": "v1.86.1",
+    "lastCommit": "2026-12-15T01:54:11Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:25.289Z"
+    "updatedAt": "2026-12-15T02:01:24.614Z"
   },
   "hadolint": {
-    "stars": 12568,
+    "stars": 12579,
     "version": "v2.16.1",
-    "lastCommit": "2026-12-07T14:35:11Z",
+    "lastCommit": "2026-12-08T12:02:34Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:08.348Z"
+    "updatedAt": "2026-12-15T02:02:08.839Z"
   },
   "helix": {
-    "stars": 47325,
+    "stars": 47279,
     "version": "25.07.1",
     "lastCommit": "2026-11-30T06:30:31Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:31.411Z"
+    "updatedAt": "2026-12-15T02:00:19.094Z"
   },
   "helm": {
-    "stars": 30625,
+    "stars": 30779,
     "version": "v4.3.3",
-    "lastCommit": "2026-12-06T22:26:18Z",
+    "lastCommit": "2026-12-14T21:35:03Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:49.844Z"
+    "updatedAt": "2026-12-15T02:01:51.748Z"
   },
   "homebrew": {
-    "stars": 50533,
-    "version": "7.0.20",
-    "lastCommit": "2026-12-07T19:12:21Z",
+    "stars": 50582,
+    "version": "7.0.21",
+    "lastCommit": "2026-12-14T20:02:42Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:28.539Z"
+    "updatedAt": "2026-12-15T02:02:29.414Z"
   },
   "hono": {
-    "stars": 33383,
-    "version": "4.13.23",
-    "lastCommit": "2026-12-07T10:31:39Z",
-    "weeklyDownloads": 122985234,
-    "updatedAt": "2026-12-07T19:50:13.358Z"
+    "stars": 33380,
+    "version": "5.0.3",
+    "lastCommit": "2026-12-14T08:46:58Z",
+    "weeklyDownloads": 126284709,
+    "updatedAt": "2026-12-15T02:01:14.909Z"
   },
   "htmx": {
-    "stars": 49671,
+    "stars": 49692,
     "version": "2.0.11",
     "lastCommit": "2026-12-05T20:20:00Z",
-    "weeklyDownloads": 708624,
-    "updatedAt": "2026-12-07T19:49:50.868Z"
+    "weeklyDownloads": 633915,
+    "updatedAt": "2026-12-15T02:00:42.537Z"
   },
   "httpie": {
-    "stars": 38828,
+    "stars": 38759,
     "version": "3.2.4",
     "lastCommit": "2024-12-17T17:30:35Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:29.950Z"
+    "updatedAt": "2026-12-15T02:02:31.114Z"
   },
   "hugging-face": {
-    "stars": 169701,
+    "stars": 169830,
     "version": "4.3.2",
-    "lastCommit": "2026-12-07T19:31:45Z",
-    "weeklyDownloads": 4884118,
-    "updatedAt": "2026-12-07T19:51:23.787Z"
+    "lastCommit": "2026-12-14T23:31:15Z",
+    "weeklyDownloads": 4790448,
+    "updatedAt": "2026-12-15T02:02:24.563Z"
   },
   "husky": {
-    "stars": 35411,
+    "stars": 35422,
     "version": "9.1.7",
     "lastCommit": "2026-03-19T23:03:16Z",
-    "weeklyDownloads": 54855969,
-    "updatedAt": "2026-12-07T19:49:41.905Z"
+    "weeklyDownloads": 55417079,
+    "updatedAt": "2026-12-15T02:00:32.260Z"
   },
   "insomnia": {
-    "stars": 40208,
+    "stars": 40225,
     "version": "core@13.5.0",
-    "lastCommit": "2026-12-07T10:56:46Z",
+    "lastCommit": "2026-12-15T01:05:29Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:17.718Z"
+    "updatedAt": "2026-12-15T02:02:18.102Z"
   },
   "iterm2": {
-    "stars": 18362,
+    "stars": 18373,
     "version": null,
-    "lastCommit": "2026-12-07T08:36:13Z",
+    "lastCommit": "2026-12-14T18:59:53Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:36.938Z"
+    "updatedAt": "2026-12-15T02:00:26.019Z"
   },
   "jenkins": {
-    "stars": 26857,
-    "version": "jenkins-2.593",
-    "lastCommit": "2026-12-07T14:16:16Z",
+    "stars": 26854,
+    "version": "jenkins-2.594",
+    "lastCommit": "2026-12-14T22:51:12Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:53.820Z"
+    "updatedAt": "2026-12-15T02:01:56.091Z"
   },
   "jest": {
-    "stars": 45490,
+    "stars": 45460,
     "version": "30.5.2",
-    "lastCommit": "2026-12-07T18:50:25Z",
-    "weeklyDownloads": 64851918,
-    "updatedAt": "2026-12-07T19:50:55.892Z"
+    "lastCommit": "2026-12-13T15:17:40Z",
+    "weeklyDownloads": 65025061,
+    "updatedAt": "2026-12-15T02:01:58.273Z"
   },
   "jq": {
-    "stars": 36696,
+    "stars": 36588,
     "version": "jq-1.8.2",
-    "lastCommit": "2026-12-07T13:39:19Z",
+    "lastCommit": "2026-12-11T07:58:59Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:29.412Z"
+    "updatedAt": "2026-12-15T02:02:30.425Z"
   },
   "jujutsu": {
-    "stars": 32801,
+    "stars": 32891,
     "version": "v0.48.0",
-    "lastCommit": "2026-12-07T19:40:03Z",
+    "lastCommit": "2026-12-15T01:24:27Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:44.540Z"
+    "updatedAt": "2026-12-15T02:00:35.230Z"
   },
   "junit": {
-    "stars": 7065,
+    "stars": 7070,
     "version": "r6.1.3",
-    "lastCommit": "2026-12-07T19:46:47Z",
+    "lastCommit": "2026-12-14T20:53:25Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:02.539Z"
+    "updatedAt": "2026-12-15T02:02:02.773Z"
   },
   "k3s": {
-    "stars": 34706,
+    "stars": 34713,
     "version": "v1.37.3+k3s1",
-    "lastCommit": "2026-12-07T09:51:40Z",
+    "lastCommit": "2026-12-14T18:21:55Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:53.273Z"
+    "updatedAt": "2026-12-15T02:01:55.405Z"
   },
   "k6": {
-    "stars": 32490,
+    "stars": 32552,
     "version": "v2.4.0",
-    "lastCommit": "2026-12-07T18:02:06Z",
+    "lastCommit": "2026-12-14T21:04:30Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:01.788Z"
+    "updatedAt": "2026-12-15T02:02:01.913Z"
   },
   "k9s": {
-    "stars": 35247,
+    "stars": 35220,
     "version": "v0.60.0",
-    "lastCommit": "2026-12-06T16:52:16Z",
+    "lastCommit": "2026-12-12T07:03:20Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:54.700Z"
+    "updatedAt": "2026-12-15T02:01:57.046Z"
   },
   "kafka": {
-    "stars": 34453,
+    "stars": 34486,
     "version": null,
-    "lastCommit": "2026-12-06T18:37:59Z",
+    "lastCommit": "2026-12-15T00:52:53Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:25.848Z"
+    "updatedAt": "2026-12-15T02:01:25.213Z"
   },
   "kakoune": {
-    "stars": 11172,
+    "stars": 11180,
     "version": "v2026.05.21",
     "lastCommit": "2026-11-25T09:09:52Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:32.628Z"
+    "updatedAt": "2026-12-15T02:00:20.531Z"
   },
   "keycloak": {
-    "stars": 38275,
+    "stars": 38368,
     "version": "26.8.2",
-    "lastCommit": "2026-12-07T18:28:35Z",
+    "lastCommit": "2026-12-15T00:39:05Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:24.702Z"
+    "updatedAt": "2026-12-15T02:01:23.931Z"
   },
   "kitty": {
-    "stars": 36073,
+    "stars": 36102,
     "version": "v0.51.1",
-    "lastCommit": "2026-12-07T11:41:09Z",
+    "lastCommit": "2026-12-14T21:32:27Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:35.263Z"
+    "updatedAt": "2026-12-15T02:00:23.889Z"
   },
   "knip": {
-    "stars": 12803,
-    "version": "6.53.0",
-    "lastCommit": "2026-12-06T15:59:53Z",
-    "weeklyDownloads": 36222635,
-    "updatedAt": "2026-12-07T19:51:09.691Z"
+    "stars": 12845,
+    "version": "6.56.0",
+    "lastCommit": "2026-12-13T17:08:11Z",
+    "weeklyDownloads": 37452976,
+    "updatedAt": "2026-12-15T02:02:09.887Z"
   },
   "kubernetes": {
-    "stars": 128975,
-    "version": "v1.37.3",
-    "lastCommit": "2026-12-07T17:30:41Z",
+    "stars": 128903,
+    "version": "v1.37.4",
+    "lastCommit": "2026-12-10T05:33:14Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:47.692Z"
+    "updatedAt": "2026-12-15T02:01:49.471Z"
   },
   "kysely": {
-    "stars": 14406,
+    "stars": 14418,
     "version": "0.29.9",
-    "lastCommit": "2026-12-07T18:53:28Z",
-    "weeklyDownloads": 34021602,
-    "updatedAt": "2026-12-07T19:50:43.961Z"
+    "lastCommit": "2026-12-15T01:47:39Z",
+    "weeklyDownloads": 33144843,
+    "updatedAt": "2026-12-15T02:01:45.207Z"
   },
   "langchain": {
-    "stars": 150477,
-    "version": "1.6.10",
-    "lastCommit": "2026-12-07T18:36:11Z",
-    "weeklyDownloads": 4330368,
-    "updatedAt": "2026-12-07T19:51:23.136Z"
+    "stars": 150804,
+    "version": "1.6.12",
+    "lastCommit": "2026-12-15T00:01:25Z",
+    "weeklyDownloads": 4588078,
+    "updatedAt": "2026-12-15T02:02:23.958Z"
   },
   "lapce": {
-    "stars": 39174,
+    "stars": 39206,
     "version": "v0.4.6",
-    "lastCommit": "2026-11-29T00:24:38Z",
+    "lastCommit": "2026-12-14T22:10:02Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:33.411Z"
+    "updatedAt": "2026-12-15T02:00:21.558Z"
   },
   "laravel": {
-    "stars": 35405,
-    "version": "v13.45.0",
-    "lastCommit": "2026-12-07T16:31:15Z",
+    "stars": 35418,
+    "version": "v13.46.0",
+    "lastCommit": "2026-12-14T18:30:14Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:21.199Z"
+    "updatedAt": "2026-12-15T02:01:20.194Z"
   },
   "lazygit": {
-    "stars": 84395,
-    "version": "v0.67.0",
-    "lastCommit": "2026-12-07T15:46:23Z",
+    "stars": 84432,
+    "version": "v0.68.0",
+    "lastCommit": "2026-12-13T18:04:58Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:39.145Z"
+    "updatedAt": "2026-12-15T02:00:28.788Z"
   },
   "lazyvim": {
-    "stars": 27963,
-    "version": "v16.0.2",
-    "lastCommit": "2026-11-08T21:06:12Z",
+    "stars": 27991,
+    "version": "v16.0.3",
+    "lastCommit": "2026-12-08T18:09:14Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:34.709Z"
+    "updatedAt": "2026-12-15T02:00:23.182Z"
   },
   "lefthook": {
-    "stars": 9089,
-    "version": "2.3.2",
-    "lastCommit": "2026-12-07T16:46:28Z",
-    "weeklyDownloads": 10872741,
-    "updatedAt": "2026-12-07T19:49:42.165Z"
+    "stars": 9106,
+    "version": "2.3.3",
+    "lastCommit": "2026-12-14T07:11:08Z",
+    "weeklyDownloads": 10778380,
+    "updatedAt": "2026-12-15T02:00:32.553Z"
   },
   "lighthouse": {
-    "stars": 31332,
-    "version": "13.7.0",
-    "lastCommit": "2026-12-04T22:29:50Z",
-    "weeklyDownloads": 8802385,
-    "updatedAt": "2026-12-07T19:51:09.993Z"
+    "stars": 31368,
+    "version": "13.8.0",
+    "lastCommit": "2026-12-13T20:54:57Z",
+    "weeklyDownloads": 9007779,
+    "updatedAt": "2026-12-15T02:02:12.988Z"
   },
   "lint-staged": {
-    "stars": 14766,
+    "stars": 14772,
     "version": "17.7.0",
-    "lastCommit": "2026-12-06T13:06:01Z",
-    "weeklyDownloads": 44607813,
-    "updatedAt": "2026-12-07T19:49:42.368Z"
+    "lastCommit": "2026-12-14T18:30:47Z",
+    "weeklyDownloads": 45510064,
+    "updatedAt": "2026-12-15T02:00:32.850Z"
   },
   "lit": {
-    "stars": 21917,
+    "stars": 21933,
     "version": "3.3.3",
-    "lastCommit": "2026-11-05T20:00:37Z",
-    "weeklyDownloads": 10980660,
-    "updatedAt": "2026-12-07T19:49:51.416Z"
+    "lastCommit": "2026-12-08T18:36:26Z",
+    "weeklyDownloads": 11974668,
+    "updatedAt": "2026-12-15T02:00:43.197Z"
   },
   "llama-cpp": {
-    "stars": 138046,
+    "stars": 139205,
     "version": "v1.1.1",
-    "lastCommit": "2026-12-07T19:49:41Z",
+    "lastCommit": "2026-12-15T02:01:28Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:19.808Z"
+    "updatedAt": "2026-12-15T02:02:20.506Z"
   },
   "llamaindex": {
-    "stars": 53180,
+    "stars": 53263,
     "version": "v0.14.26",
-    "lastCommit": "2026-12-06T22:00:18Z",
+    "lastCommit": "2026-12-14T18:11:20Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:23.480Z"
+    "updatedAt": "2026-12-15T02:02:24.283Z"
   },
   "locust": {
-    "stars": 28329,
+    "stars": 28346,
     "version": "2.48.0",
-    "lastCommit": "2026-12-07T19:05:07Z",
+    "lastCommit": "2026-12-13T11:27:21Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:13.291Z"
+    "updatedAt": "2026-12-15T02:02:13.635Z"
   },
   "loki": {
-    "stars": 29395,
+    "stars": 29599,
     "version": "v3.7.11",
-    "lastCommit": "2026-12-07T19:39:10Z",
+    "lastCommit": "2026-12-15T01:27:01Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:51.924Z"
+    "updatedAt": "2026-12-15T02:01:53.875Z"
   },
   "mariadb": {
-    "stars": 8729,
+    "stars": 8768,
     "version": "mariadb-13.1.2",
-    "lastCommit": "2026-12-07T17:19:59Z",
+    "lastCommit": "2026-12-15T01:34:32Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:39.949Z"
+    "updatedAt": "2026-12-15T02:01:40.397Z"
   },
   "mcp": {
-    "stars": 9862,
+    "stars": 9920,
     "version": "2026-07-28",
-    "lastCommit": "2026-12-07T15:44:12Z",
+    "lastCommit": "2026-12-14T12:13:30Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:24.099Z"
+    "updatedAt": "2026-12-15T02:02:24.898Z"
   },
   "meilisearch": {
-    "stars": 60157,
-    "version": "v1.60.0",
-    "lastCommit": "2026-12-07T10:01:57Z",
+    "stars": 60217,
+    "version": "v1.60.1",
+    "lastCommit": "2026-12-14T17:04:46Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:41.136Z"
+    "updatedAt": "2026-12-15T02:01:41.696Z"
   },
   "memcached": {
-    "stars": 14317,
+    "stars": 14326,
     "version": null,
-    "lastCommit": "2026-12-03T07:11:32Z",
+    "lastCommit": "2026-12-13T21:00:55Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:46.871Z"
+    "updatedAt": "2026-12-15T02:01:48.519Z"
   },
   "mermaid": {
-    "stars": 91371,
+    "stars": 91453,
     "version": "12.4.1",
-    "lastCommit": "2026-12-07T18:34:50Z",
-    "weeklyDownloads": 30669245,
-    "updatedAt": "2026-12-07T19:51:28.001Z"
+    "lastCommit": "2026-12-14T21:03:45Z",
+    "weeklyDownloads": 31014910,
+    "updatedAt": "2026-12-15T02:02:28.732Z"
   },
   "metabase": {
-    "stars": 50830,
-    "version": "v0.65.8",
-    "lastCommit": "2026-12-07T19:50:01Z",
+    "stars": 50940,
+    "version": "v0.65.9",
+    "lastCommit": "2026-12-15T01:57:59Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:45.679Z"
+    "updatedAt": "2026-12-15T02:01:47.237Z"
   },
   "micro": {
-    "stars": 30130,
+    "stars": 30118,
     "version": "v2.0.15",
-    "lastCommit": "2026-12-07T00:22:40Z",
+    "lastCommit": "2026-12-15T00:25:01Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:33.113Z"
+    "updatedAt": "2026-12-15T02:00:21.206Z"
   },
   "minio": {
-    "stars": 61307,
+    "stars": 61207,
     "version": "RELEASE.2025-10-15T17-29-55Z",
     "lastCommit": "2026-04-24T17:54:39Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:42.864Z"
+    "updatedAt": "2026-12-15T02:01:43.821Z"
   },
   "mocha": {
-    "stars": 22905,
+    "stars": 22906,
     "version": "12.0.3",
-    "lastCommit": "2026-12-07T17:57:25Z",
-    "weeklyDownloads": 15258796,
-    "updatedAt": "2026-12-07T19:51:00.929Z"
+    "lastCommit": "2026-12-14T17:54:37Z",
+    "weeklyDownloads": 15549315,
+    "updatedAt": "2026-12-15T02:02:00.907Z"
   },
   "mongodb": {
-    "stars": 28813,
+    "stars": 28748,
     "version": null,
-    "lastCommit": "2026-12-07T19:42:36Z",
+    "lastCommit": "2026-12-14T23:58:40Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:35.456Z"
+    "updatedAt": "2026-12-15T02:01:35.736Z"
   },
   "motion": {
-    "stars": 36175,
-    "version": "15.0.1",
-    "lastCommit": "2026-12-07T14:21:14Z",
-    "weeklyDownloads": 42108378,
-    "updatedAt": "2026-12-07T19:50:03.989Z"
+    "stars": 36566,
+    "version": "15.0.2",
+    "lastCommit": "2026-12-14T15:13:30Z",
+    "weeklyDownloads": 43869741,
+    "updatedAt": "2026-12-15T02:01:05.140Z"
   },
   "msw": {
-    "stars": 18380,
-    "version": "3.0.9",
-    "lastCommit": "2026-12-07T18:37:50Z",
-    "weeklyDownloads": 38577580,
-    "updatedAt": "2026-12-07T19:51:02.881Z"
+    "stars": 18387,
+    "version": "3.0.11",
+    "lastCommit": "2026-12-15T01:17:02Z",
+    "weeklyDownloads": 39391392,
+    "updatedAt": "2026-12-15T02:02:03.050Z"
   },
   "mui": {
-    "stars": 99463,
+    "stars": 99487,
     "version": "9.6.0",
-    "lastCommit": "2026-12-07T18:50:43Z",
-    "weeklyDownloads": 16034910,
-    "updatedAt": "2026-12-07T19:49:54.058Z"
+    "lastCommit": "2026-12-15T00:35:31Z",
+    "weeklyDownloads": 15965403,
+    "updatedAt": "2026-12-15T02:00:46.367Z"
   },
   "mypy": {
-    "stars": 20757,
+    "stars": 20765,
     "version": null,
-    "lastCommit": "2026-12-07T04:42:06Z",
+    "lastCommit": "2026-12-14T15:35:15Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:07.043Z"
+    "updatedAt": "2026-12-15T02:02:07.545Z"
   },
   "mysql": {
-    "stars": 12540,
+    "stars": 12544,
     "version": null,
-    "lastCommit": "2026-12-01T23:12:00Z",
+    "lastCommit": "2026-12-10T10:12:56Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:39.673Z"
+    "updatedAt": "2026-12-15T02:01:40.035Z"
   },
   "n8n": {
-    "stars": 213410,
-    "version": "2.50.8",
-    "lastCommit": "2026-12-07T19:47:54Z",
-    "weeklyDownloads": 132330,
-    "updatedAt": "2026-12-07T19:51:24.374Z"
+    "stars": 214176,
+    "version": "2.50.11",
+    "lastCommit": "2026-12-15T01:13:32Z",
+    "weeklyDownloads": 132084,
+    "updatedAt": "2026-12-15T02:02:27.984Z"
   },
   "neo4j": {
-    "stars": 17537,
+    "stars": 17556,
     "version": "3.2.0-alpha08",
-    "lastCommit": "2026-11-23T18:10:12Z",
+    "lastCommit": "2026-12-10T11:50:24Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:41.716Z"
+    "updatedAt": "2026-12-15T02:01:42.402Z"
   },
   "neon": {
-    "stars": 23476,
+    "stars": 23498,
     "version": "release-proxy-8853",
     "lastCommit": "2026-08-31T11:03:14Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:42.286Z"
+    "updatedAt": "2026-12-15T02:01:43.088Z"
   },
   "neovide": {
-    "stars": 15328,
+    "stars": 15344,
     "version": "0.17.7",
-    "lastCommit": "2026-12-07T05:34:29Z",
+    "lastCommit": "2026-12-12T05:18:06Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:38.633Z"
+    "updatedAt": "2026-12-15T02:00:28.130Z"
   },
   "neovim": {
-    "stars": 104351,
-    "version": "v0.12.7",
-    "lastCommit": "2026-12-07T12:27:56Z",
+    "stars": 104312,
+    "version": "v0.13.0",
+    "lastCommit": "2026-12-15T01:15:25Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:30.779Z"
+    "updatedAt": "2026-12-15T02:00:18.421Z"
   },
   "nestjs": {
-    "stars": 77314,
+    "stars": 77192,
     "version": "12.6.3",
-    "lastCommit": "2026-12-07T07:40:34Z",
-    "weeklyDownloads": 26660775,
-    "updatedAt": "2026-12-07T19:50:17.885Z"
+    "lastCommit": "2026-12-14T20:56:54Z",
+    "weeklyDownloads": 26505340,
+    "updatedAt": "2026-12-15T02:01:19.460Z"
   },
   "netbeans": {
-    "stars": 3166,
+    "stars": 3169,
     "version": "32",
-    "lastCommit": "2026-12-06T19:00:22Z",
+    "lastCommit": "2026-12-14T22:35:23Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:32.069Z"
+    "updatedAt": "2026-12-15T02:00:19.790Z"
   },
   "nextjs": {
-    "stars": 144025,
+    "stars": 144023,
     "version": "16.5.1",
-    "lastCommit": "2026-12-07T19:48:23Z",
-    "weeklyDownloads": 93057402,
-    "updatedAt": "2026-12-07T19:49:46.437Z"
+    "lastCommit": "2026-12-15T01:35:22Z",
+    "weeklyDownloads": 94608887,
+    "updatedAt": "2026-12-15T02:00:37.460Z"
   },
   "nginx": {
-    "stars": 34431,
-    "version": "release-1.31.10",
-    "lastCommit": "2026-11-27T15:22:15Z",
+    "stars": 34506,
+    "version": "release-1.31.11",
+    "lastCommit": "2026-12-14T21:19:04Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:48.936Z"
+    "updatedAt": "2026-12-15T02:01:50.721Z"
   },
   "nodejs": {
-    "stars": 123644,
-    "version": "v27.0.0-alpha.0.2.0",
-    "lastCommit": "2026-12-07T18:02:52Z",
+    "stars": 123686,
+    "version": "v27.0.0-alpha.0.3.0",
+    "lastCommit": "2026-12-15T01:05:43Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:11.802Z"
+    "updatedAt": "2026-12-15T02:01:13.329Z"
   },
   "notepad-plus-plus": {
-    "stars": 30084,
+    "stars": 30149,
     "version": "v8.9.9.1",
-    "lastCommit": "2026-12-06T02:14:17Z",
+    "lastCommit": "2026-12-14T05:51:26Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:33.981Z"
+    "updatedAt": "2026-12-15T02:00:22.299Z"
   },
   "nushell": {
-    "stars": 41347,
+    "stars": 41261,
     "version": "0.117.0",
-    "lastCommit": "2026-12-07T19:07:12Z",
+    "lastCommit": "2026-12-15T01:01:50Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:37.971Z"
+    "updatedAt": "2026-12-15T02:00:27.449Z"
   },
   "nuxt": {
-    "stars": 61208,
+    "stars": 61139,
     "version": "4.7.1",
-    "lastCommit": "2026-12-07T19:03:48Z",
-    "weeklyDownloads": 3811646,
-    "updatedAt": "2026-12-07T19:49:48.755Z"
+    "lastCommit": "2026-12-15T01:11:19Z",
+    "weeklyDownloads": 3850506,
+    "updatedAt": "2026-12-15T02:00:40.194Z"
   },
   "nx": {
-    "stars": 29510,
+    "stars": 29497,
     "version": "24.1.1",
-    "lastCommit": "2026-12-07T19:47:14Z",
-    "weeklyDownloads": 16205318,
-    "updatedAt": "2026-12-07T19:50:54.410Z"
+    "lastCommit": "2026-12-15T01:57:25Z",
+    "weeklyDownloads": 16524286,
+    "updatedAt": "2026-12-15T02:01:56.711Z"
   },
   "oh-my-zsh": {
-    "stars": 191203,
+    "stars": 191208,
     "version": null,
-    "lastCommit": "2026-12-06T12:52:03Z",
+    "lastCommit": "2026-12-14T18:48:29Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:37.710Z"
+    "updatedAt": "2026-12-15T02:00:27.068Z"
   },
   "ollama": {
-    "stars": 189495,
-    "version": "v0.40.21",
-    "lastCommit": "2026-12-07T19:48:24Z",
+    "stars": 190175,
+    "version": "v0.40.22",
+    "lastCommit": "2026-12-15T00:58:13Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:19.491Z"
+    "updatedAt": "2026-12-15T02:02:20.230Z"
   },
   "openapi-generator": {
-    "stars": 26894,
-    "version": "2.44.0",
-    "lastCommit": "2026-12-07T17:39:14Z",
-    "weeklyDownloads": 2167741,
-    "updatedAt": "2026-12-07T19:50:25.003Z"
+    "stars": 26902,
+    "version": "2.44.1",
+    "lastCommit": "2026-12-14T12:49:43Z",
+    "weeklyDownloads": 2187659,
+    "updatedAt": "2026-12-15T02:01:24.245Z"
   },
   "opensearch": {
-    "stars": 14123,
+    "stars": 14149,
     "version": "3.10.1",
-    "lastCommit": "2026-12-07T19:46:48Z",
+    "lastCommit": "2026-12-14T21:14:44Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:40.894Z"
+    "updatedAt": "2026-12-15T02:01:41.413Z"
   },
   "opentelemetry": {
-    "stars": 7848,
-    "version": "v0.166.0",
-    "lastCommit": "2026-12-07T19:37:58Z",
+    "stars": 7874,
+    "version": "v0.167.0",
+    "lastCommit": "2026-12-14T23:48:19Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:52.222Z"
+    "updatedAt": "2026-12-15T02:01:54.213Z"
   },
   "opentofu": {
-    "stars": 31109,
+    "stars": 31214,
     "version": "v1.13.11",
-    "lastCommit": "2026-12-07T18:47:41Z",
+    "lastCommit": "2026-12-14T21:34:18Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:51.347Z"
+    "updatedAt": "2026-12-15T02:01:53.157Z"
   },
   "oxlint": {
-    "stars": 23843,
-    "version": "1.97.0",
-    "lastCommit": "2026-12-07T19:39:56Z",
-    "weeklyDownloads": 57950000,
-    "updatedAt": "2026-12-07T19:51:06.458Z"
+    "stars": 23850,
+    "version": "1.98.0",
+    "lastCommit": "2026-12-15T00:12:27Z",
+    "weeklyDownloads": 60406279,
+    "updatedAt": "2026-12-15T02:02:06.820Z"
   },
   "parcel": {
-    "stars": 44032,
+    "stars": 44037,
     "version": "2.16.4",
-    "lastCommit": "2026-12-05T17:29:49Z",
-    "weeklyDownloads": 392032,
-    "updatedAt": "2026-12-07T19:49:52.758Z"
+    "lastCommit": "2026-12-14T06:46:51Z",
+    "weeklyDownloads": 352055,
+    "updatedAt": "2026-12-15T02:00:44.831Z"
   },
   "pgadmin": {
-    "stars": 3969,
+    "stars": 3974,
     "version": null,
-    "lastCommit": "2026-12-07T11:09:12Z",
+    "lastCommit": "2026-12-14T16:44:43Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:45.370Z"
+    "updatedAt": "2026-12-15T02:01:46.940Z"
   },
   "pgvector": {
-    "stars": 23955,
+    "stars": 24024,
     "version": null,
-    "lastCommit": "2026-12-07T19:42:32Z",
+    "lastCommit": "2026-12-11T23:06:55Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:43.352Z"
+    "updatedAt": "2026-12-15T02:01:44.482Z"
   },
   "phoenix": {
-    "stars": 23317,
-    "version": "v1.8.17",
-    "lastCommit": "2026-12-03T15:43:34Z",
+    "stars": 23241,
+    "version": "v1.8.19",
+    "lastCommit": "2026-12-14T10:50:48Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:23.331Z"
+    "updatedAt": "2026-12-15T02:01:22.212Z"
   },
   "playwright": {
-    "stars": 102022,
-    "version": "1.65.2",
-    "lastCommit": "2026-12-07T18:37:09Z",
-    "weeklyDownloads": 147183403,
-    "updatedAt": "2026-12-07T19:50:58.116Z"
+    "stars": 102525,
+    "version": "1.66.0",
+    "lastCommit": "2026-12-15T01:25:29Z",
+    "weeklyDownloads": 145264124,
+    "updatedAt": "2026-12-15T02:01:58.608Z"
   },
   "pnpm": {
-    "stars": 37229,
-    "version": "12.26.0",
-    "lastCommit": "2026-12-07T19:40:03Z",
-    "weeklyDownloads": 380334272,
-    "updatedAt": "2026-12-07T19:50:11.494Z"
+    "stars": 37269,
+    "version": "12.29.0",
+    "lastCommit": "2026-12-15T01:42:03Z",
+    "weeklyDownloads": 387927714,
+    "updatedAt": "2026-12-15T02:01:12.971Z"
   },
   "pocketbase": {
-    "stars": 61630,
+    "stars": 61531,
     "version": "v0.40.6",
     "lastCommit": "2026-10-26T18:07:11Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:30.535Z"
+    "updatedAt": "2026-12-15T02:01:30.526Z"
   },
   "podman": {
-    "stars": 33473,
+    "stars": 33517,
     "version": "v6.2.1",
-    "lastCommit": "2026-12-07T17:52:41Z",
+    "lastCommit": "2026-12-14T21:54:58Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:52.735Z"
+    "updatedAt": "2026-12-15T02:01:54.783Z"
   },
   "postgresql": {
-    "stars": 23109,
+    "stars": 23197,
     "version": null,
-    "lastCommit": "2026-12-07T14:46:42Z",
+    "lastCommit": "2026-12-15T01:05:31Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:34.520Z"
+    "updatedAt": "2026-12-15T02:01:34.723Z"
   },
   "pre-commit": {
-    "stars": 15729,
+    "stars": 15740,
     "version": "v4.7.0",
-    "lastCommit": "2026-11-09T21:42:14Z",
+    "lastCommit": "2026-12-11T21:22:18Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:40.028Z"
+    "updatedAt": "2026-12-15T02:00:29.780Z"
   },
   "preact": {
-    "stars": 39047,
+    "stars": 39051,
     "version": "11.3.0",
-    "lastCommit": "2026-12-07T16:49:09Z",
-    "weeklyDownloads": 63499908,
-    "updatedAt": "2026-12-07T19:49:49.747Z"
+    "lastCommit": "2026-12-13T14:29:50Z",
+    "weeklyDownloads": 63924792,
+    "updatedAt": "2026-12-15T02:00:41.157Z"
   },
   "prettier": {
-    "stars": 52511,
-    "version": "3.10.2",
-    "lastCommit": "2026-12-07T12:01:11Z",
-    "weeklyDownloads": 205117537,
-    "updatedAt": "2026-12-07T19:50:59.671Z"
+    "stars": 52810,
+    "version": "3.10.3",
+    "lastCommit": "2026-12-14T12:33:06Z",
+    "weeklyDownloads": 207762991,
+    "updatedAt": "2026-12-15T02:01:59.609Z"
   },
   "prisma": {
-    "stars": 47845,
-    "version": "8.0.0-rc.40",
-    "lastCommit": "2026-12-07T18:19:45Z",
-    "weeklyDownloads": 26918018,
-    "updatedAt": "2026-12-07T19:50:35.998Z"
+    "stars": 47829,
+    "version": "8.0.0-rc.43",
+    "lastCommit": "2026-12-14T20:03:43Z",
+    "weeklyDownloads": 27068656,
+    "updatedAt": "2026-12-15T02:01:36.303Z"
   },
   "prometheus": {
-    "stars": 68275,
-    "version": "v3.16.0",
-    "lastCommit": "2026-12-07T18:06:37Z",
+    "stars": 68379,
+    "version": "v3.17.0",
+    "lastCommit": "2026-12-14T19:44:32Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:51.617Z"
+    "updatedAt": "2026-12-15T02:01:53.467Z"
   },
   "pulumi": {
-    "stars": 25989,
-    "version": "v3.279.0",
-    "lastCommit": "2026-12-07T16:50:24Z",
+    "stars": 26004,
+    "version": "v3.280.0",
+    "lastCommit": "2026-12-14T22:07:10Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:51.016Z"
+    "updatedAt": "2026-12-15T02:01:52.791Z"
   },
   "puppeteer": {
-    "stars": 95943,
-    "version": "26.0.0",
-    "lastCommit": "2026-12-07T11:06:12Z",
-    "weeklyDownloads": 16621098,
-    "updatedAt": "2026-12-07T19:51:01.511Z"
+    "stars": 95962,
+    "version": "26.1.0",
+    "lastCommit": "2026-12-14T18:07:24Z",
+    "weeklyDownloads": 16403077,
+    "updatedAt": "2026-12-15T02:02:01.564Z"
   },
   "pydantic": {
-    "stars": 29902,
+    "stars": 29940,
     "version": "v2.14.4",
-    "lastCommit": "2026-12-07T14:15:28Z",
+    "lastCommit": "2026-12-14T18:17:29Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:26.650Z"
+    "updatedAt": "2026-12-15T02:01:26.247Z"
   },
   "pyright": {
-    "stars": 15772,
+    "stars": 15778,
     "version": "1.1.414",
-    "lastCommit": "2026-12-07T17:55:05Z",
-    "weeklyDownloads": 1193164,
-    "updatedAt": "2026-12-07T19:51:07.297Z"
+    "lastCommit": "2026-12-14T20:38:29Z",
+    "weeklyDownloads": 1270469,
+    "updatedAt": "2026-12-15T02:02:07.833Z"
   },
   "pytest": {
-    "stars": 14929,
+    "stars": 14886,
     "version": "9.2.0",
-    "lastCommit": "2026-12-06T07:03:03Z",
+    "lastCommit": "2026-12-14T22:18:31Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:02.053Z"
+    "updatedAt": "2026-12-15T02:02:02.198Z"
   },
   "python": {
-    "stars": 78038,
+    "stars": 77955,
     "version": null,
-    "lastCommit": "2026-12-07T15:44:41Z",
+    "lastCommit": "2026-12-14T23:04:05Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:24.209Z"
+    "updatedAt": "2026-12-15T02:01:23.191Z"
   },
   "qdrant": {
-    "stars": 35917,
+    "stars": 36049,
     "version": "v1.20.3",
-    "lastCommit": "2026-12-07T17:53:41Z",
+    "lastCommit": "2026-12-15T01:04:24Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:43.110Z"
+    "updatedAt": "2026-12-15T02:01:44.169Z"
   },
   "qwik": {
-    "stars": 22079,
+    "stars": 22083,
     "version": "1.20.5",
-    "lastCommit": "2026-12-07T18:55:18Z",
-    "weeklyDownloads": 65137,
-    "updatedAt": "2026-12-07T19:49:50.018Z"
+    "lastCommit": "2026-12-14T21:39:04Z",
+    "weeklyDownloads": 53371,
+    "updatedAt": "2026-12-15T02:00:41.470Z"
   },
   "rabbitmq": {
-    "stars": 14002,
-    "version": "v4.4.1",
-    "lastCommit": "2026-12-07T18:20:29Z",
+    "stars": 14013,
+    "version": "v4.4.2",
+    "lastCommit": "2026-12-15T00:49:12Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:25.555Z"
+    "updatedAt": "2026-12-15T02:01:24.917Z"
   },
   "radix-ui": {
-    "stars": 19817,
-    "version": "1.8.3",
-    "lastCommit": "2026-12-07T19:29:33Z",
-    "weeklyDownloads": 30238262,
-    "updatedAt": "2026-12-07T19:49:53.737Z"
+    "stars": 19792,
+    "version": "1.8.4",
+    "lastCommit": "2026-12-13T23:56:51Z",
+    "weeklyDownloads": 30379525,
+    "updatedAt": "2026-12-15T02:00:46.061Z"
   },
   "rails": {
-    "stars": 59212,
+    "stars": 59073,
     "version": "v8.1.4.1",
-    "lastCommit": "2026-12-07T19:35:32Z",
+    "lastCommit": "2026-12-15T01:54:03Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:21.675Z"
+    "updatedAt": "2026-12-15T02:01:20.514Z"
   },
   "react": {
-    "stars": 252500,
+    "stars": 252576,
     "version": "19.3.1",
-    "lastCommit": "2026-12-07T17:37:13Z",
-    "weeklyDownloads": 287798944,
-    "updatedAt": "2026-12-07T19:49:46.127Z"
+    "lastCommit": "2026-12-14T23:47:59Z",
+    "weeklyDownloads": 293771700,
+    "updatedAt": "2026-12-15T02:00:37.133Z"
   },
   "react-hook-form": {
-    "stars": 44937,
+    "stars": 44946,
     "version": "7.93.0",
-    "lastCommit": "2026-12-06T10:37:00Z",
-    "weeklyDownloads": 69842412,
-    "updatedAt": "2026-12-07T19:50:08.461Z"
+    "lastCommit": "2026-12-14T21:17:49Z",
+    "weeklyDownloads": 70207247,
+    "updatedAt": "2026-12-15T02:01:09.899Z"
   },
   "react-router": {
-    "stars": 56664,
-    "version": "8.5.3",
-    "lastCommit": "2026-12-07T19:25:43Z",
-    "weeklyDownloads": 85978221,
-    "updatedAt": "2026-12-07T19:49:50.286Z"
+    "stars": 56669,
+    "version": "8.5.4",
+    "lastCommit": "2026-12-14T22:22:09Z",
+    "weeklyDownloads": 85367656,
+    "updatedAt": "2026-12-15T02:00:41.778Z"
   },
   "react-three-fiber": {
-    "stars": 34200,
+    "stars": 34383,
     "version": "9.8.2",
-    "lastCommit": "2026-12-06T22:33:48Z",
-    "weeklyDownloads": 9343151,
-    "updatedAt": "2026-12-07T19:50:04.833Z"
+    "lastCommit": "2026-12-08T15:33:10Z",
+    "weeklyDownloads": 9543102,
+    "updatedAt": "2026-12-15T02:01:06.028Z"
   },
   "redis": {
-    "stars": 78032,
-    "version": "8.12.1",
-    "lastCommit": "2026-12-04T15:54:52Z",
+    "stars": 77962,
+    "version": "8.12.2",
+    "lastCommit": "2026-12-15T01:38:02Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:35.167Z"
+    "updatedAt": "2026-12-15T02:01:35.414Z"
   },
   "redux-toolkit": {
-    "stars": 11249,
+    "stars": 11245,
     "version": "2.16.0",
-    "lastCommit": "2026-12-06T21:20:31Z",
-    "weeklyDownloads": 54516623,
-    "updatedAt": "2026-12-07T19:49:53.010Z"
+    "lastCommit": "2026-12-15T01:45:15Z",
+    "weeklyDownloads": 54646924,
+    "updatedAt": "2026-12-15T02:00:45.127Z"
   },
   "release-please": {
-    "stars": 7848,
-    "version": "17.12.0",
-    "lastCommit": "2026-12-04T19:59:09Z",
-    "weeklyDownloads": 688444,
-    "updatedAt": "2026-12-07T19:49:44.019Z"
+    "stars": 7876,
+    "version": "17.12.1",
+    "lastCommit": "2026-12-14T22:35:12Z",
+    "weeklyDownloads": 625748,
+    "updatedAt": "2026-12-15T02:00:34.579Z"
   },
   "renovate": {
-    "stars": 23416,
-    "version": "45.20.1",
-    "lastCommit": "2026-12-07T18:17:50Z",
-    "weeklyDownloads": 699372,
-    "updatedAt": "2026-12-07T19:49:45.054Z"
+    "stars": 23501,
+    "version": "45.35.2",
+    "lastCommit": "2026-12-14T19:59:28Z",
+    "weeklyDownloads": 697210,
+    "updatedAt": "2026-12-15T02:00:35.943Z"
   },
   "ripgrep": {
-    "stars": 70898,
+    "stars": 70985,
     "version": "16.0.0",
     "lastCommit": "2026-11-24T14:57:01Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:29.131Z"
+    "updatedAt": "2026-12-15T02:02:30.067Z"
   },
   "rollup": {
-    "stars": 26314,
-    "version": "4.70.0",
-    "lastCommit": "2026-12-07T18:25:25Z",
-    "weeklyDownloads": 176688744,
-    "updatedAt": "2026-12-07T19:49:52.420Z"
+    "stars": 26312,
+    "version": "4.71.0",
+    "lastCommit": "2026-12-13T09:58:30Z",
+    "weeklyDownloads": 179213611,
+    "updatedAt": "2026-12-15T02:00:44.512Z"
   },
   "ruff": {
-    "stars": 51922,
-    "version": "0.17.6",
-    "lastCommit": "2026-12-07T19:41:09Z",
+    "stars": 51904,
+    "version": "0.17.7",
+    "lastCommit": "2026-12-15T00:41:05Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:06.740Z"
+    "updatedAt": "2026-12-15T02:02:07.256Z"
   },
   "rust": {
-    "stars": 122523,
+    "stars": 122665,
     "version": "1.100.1",
-    "lastCommit": "2026-12-07T19:00:21Z",
+    "lastCommit": "2026-12-15T01:58:56Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:23.900Z"
+    "updatedAt": "2026-12-15T02:01:22.885Z"
   },
   "selenium": {
-    "stars": 34623,
-    "version": "selenium-4.54.0",
-    "lastCommit": "2026-12-07T14:01:20Z",
+    "stars": 34660,
+    "version": "selenium-4.55.0",
+    "lastCommit": "2026-12-15T00:42:50Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:01.253Z"
+    "updatedAt": "2026-12-15T02:02:01.228Z"
   },
   "semantic-release": {
-    "stars": 24217,
+    "stars": 24233,
     "version": "26.0.2",
-    "lastCommit": "2026-12-07T17:20:21Z",
-    "weeklyDownloads": 4446786,
-    "updatedAt": "2026-12-07T19:49:43.296Z"
+    "lastCommit": "2026-12-14T23:45:43Z",
+    "weeklyDownloads": 4567880,
+    "updatedAt": "2026-12-15T02:00:33.890Z"
   },
   "semgrep": {
-    "stars": 18243,
-    "version": "v1.188.0",
-    "lastCommit": "2026-12-07T00:03:39Z",
+    "stars": 18335,
+    "version": "v1.189.0",
+    "lastCommit": "2026-12-15T00:04:04Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:08.649Z"
+    "updatedAt": "2026-12-15T02:02:09.147Z"
   },
   "shadcn-ui": {
-    "stars": 130171,
+    "stars": 130608,
     "version": "4.24.1",
-    "lastCommit": "2026-12-07T19:14:06Z",
-    "weeklyDownloads": 19150425,
-    "updatedAt": "2026-12-07T19:49:47.897Z"
+    "lastCommit": "2026-12-10T16:15:37Z",
+    "weeklyDownloads": 18987875,
+    "updatedAt": "2026-12-15T02:00:39.179Z"
   },
   "shellcheck": {
-    "stars": 40438,
+    "stars": 40458,
     "version": "v0.12.0",
-    "lastCommit": "2026-12-03T05:21:26Z",
+    "lastCommit": "2026-12-09T15:10:54Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:08.053Z"
+    "updatedAt": "2026-12-15T02:02:08.501Z"
   },
   "socket-io": {
-    "stars": 63288,
+    "stars": 63292,
     "version": "4.8.4",
-    "lastCommit": "2026-12-03T14:54:07Z",
-    "weeklyDownloads": 27288176,
-    "updatedAt": "2026-12-07T19:50:26.920Z"
+    "lastCommit": "2026-12-11T15:52:52Z",
+    "weeklyDownloads": 27703731,
+    "updatedAt": "2026-12-15T02:01:26.584Z"
   },
   "solidjs": {
-    "stars": 37112,
+    "stars": 37105,
     "version": "2.0.5",
-    "lastCommit": "2026-12-06T10:15:18Z",
-    "weeklyDownloads": 13899058,
-    "updatedAt": "2026-12-07T19:49:49.474Z"
+    "lastCommit": "2026-12-15T01:04:33Z",
+    "weeklyDownloads": 14244264,
+    "updatedAt": "2026-12-15T02:00:40.814Z"
   },
   "sonarqube": {
-    "stars": 11242,
+    "stars": 11262,
     "version": "26.12.0.136340",
-    "lastCommit": "2026-12-06T20:08:08Z",
+    "lastCommit": "2026-12-14T20:07:16Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:00.296Z"
+    "updatedAt": "2026-12-15T02:02:00.239Z"
   },
   "spring-boot": {
-    "stars": 81999,
+    "stars": 81917,
     "version": "v4.2.0",
-    "lastCommit": "2026-12-07T18:57:05Z",
+    "lastCommit": "2026-12-13T18:54:52Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:21.968Z"
+    "updatedAt": "2026-12-15T02:01:20.870Z"
   },
   "sqlalchemy": {
-    "stars": 12337,
+    "stars": 12355,
     "version": "rel_2_1_10",
-    "lastCommit": "2026-12-06T13:53:35Z",
+    "lastCommit": "2026-12-14T19:07:15Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:44.524Z"
+    "updatedAt": "2026-12-15T02:01:45.895Z"
   },
   "starship": {
-    "stars": 61239,
+    "stars": 61175,
     "version": "v1.28.0",
-    "lastCommit": "2026-12-07T05:06:06Z",
+    "lastCommit": "2026-12-15T00:17:50Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:37.498Z"
+    "updatedAt": "2026-12-15T02:00:26.710Z"
   },
   "storybook": {
-    "stars": 91917,
-    "version": "11.0.3",
-    "lastCommit": "2026-12-07T19:01:30Z",
-    "weeklyDownloads": 41411627,
-    "updatedAt": "2026-12-07T19:50:04.324Z"
+    "stars": 91948,
+    "version": "11.0.5",
+    "lastCommit": "2026-12-14T23:27:42Z",
+    "weeklyDownloads": 42315983,
+    "updatedAt": "2026-12-15T02:01:05.631Z"
   },
   "strapi": {
-    "stars": 73675,
-    "version": "5.65.0",
-    "lastCommit": "2026-12-07T18:55:28Z",
-    "weeklyDownloads": 297900,
-    "updatedAt": "2026-12-07T19:50:30.257Z"
+    "stars": 73629,
+    "version": "5.66.0",
+    "lastCommit": "2026-12-14T20:24:56Z",
+    "weeklyDownloads": 308742,
+    "updatedAt": "2026-12-15T02:01:30.163Z"
   },
   "stryker": {
-    "stars": 3478,
+    "stars": 3511,
     "version": "10.1.1",
-    "lastCommit": "2026-12-04T17:40:46Z",
-    "weeklyDownloads": 8837684,
-    "updatedAt": "2026-12-07T19:51:16.834Z"
+    "lastCommit": "2026-12-14T01:26:09Z",
+    "weeklyDownloads": 9261282,
+    "updatedAt": "2026-12-15T02:02:17.041Z"
   },
   "stylelint": {
-    "stars": 11573,
+    "stars": 11578,
     "version": "18.2.0",
-    "lastCommit": "2026-12-02T11:07:33Z",
-    "weeklyDownloads": 15841615,
-    "updatedAt": "2026-12-07T19:51:03.426Z"
+    "lastCommit": "2026-12-14T16:02:01Z",
+    "weeklyDownloads": 15978711,
+    "updatedAt": "2026-12-15T02:02:06.479Z"
   },
   "supabase": {
-    "stars": 115963,
+    "stars": 115981,
     "version": "2.120.0",
-    "lastCommit": "2026-12-07T19:42:32Z",
-    "weeklyDownloads": 68470720,
-    "updatedAt": "2026-12-07T19:50:34.791Z"
+    "lastCommit": "2026-12-15T00:40:38Z",
+    "weeklyDownloads": 69511861,
+    "updatedAt": "2026-12-15T02:01:35.057Z"
   },
   "svelte": {
-    "stars": 90314,
-    "version": "5.60.2",
-    "lastCommit": "2026-12-07T19:09:31Z",
-    "weeklyDownloads": 11160298,
-    "updatedAt": "2026-12-07T19:49:47.346Z"
+    "stars": 90171,
+    "version": "5.61.0",
+    "lastCommit": "2026-12-15T01:47:26Z",
+    "weeklyDownloads": 11443998,
+    "updatedAt": "2026-12-15T02:00:38.485Z"
   },
   "sveltekit": {
-    "stars": 20938,
-    "version": "3.5.0",
-    "lastCommit": "2026-12-07T19:34:00Z",
-    "weeklyDownloads": 5160632,
-    "updatedAt": "2026-12-07T19:49:50.568Z"
+    "stars": 20949,
+    "version": "3.5.3",
+    "lastCommit": "2026-12-14T18:36:30Z",
+    "weeklyDownloads": 5405566,
+    "updatedAt": "2026-12-15T02:00:42.142Z"
   },
   "swagger-ui": {
-    "stars": 29105,
+    "stars": 29114,
     "version": "5.36.0",
-    "lastCommit": "2026-12-05T21:56:15Z",
-    "weeklyDownloads": 157006,
-    "updatedAt": "2026-12-07T19:50:30.858Z"
+    "lastCommit": "2026-12-14T11:55:59Z",
+    "weeklyDownloads": 156796,
+    "updatedAt": "2026-12-15T02:01:30.895Z"
   },
   "tailscale": {
-    "stars": 40480,
-    "version": "v1.106.4",
-    "lastCommit": "2026-12-07T19:43:24Z",
+    "stars": 40789,
+    "version": "v1.106.5",
+    "lastCommit": "2026-12-15T01:10:23Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:55.292Z"
+    "updatedAt": "2026-12-15T02:01:57.665Z"
   },
   "tailwindcss": {
-    "stars": 99204,
+    "stars": 99167,
     "version": "4.3.5",
-    "lastCommit": "2026-12-07T17:21:01Z",
-    "weeklyDownloads": 197393398,
-    "updatedAt": "2026-12-07T19:49:47.071Z"
+    "lastCommit": "2026-12-09T17:44:28Z",
+    "weeklyDownloads": 200651514,
+    "updatedAt": "2026-12-15T02:00:38.151Z"
   },
   "tanstack-query": {
-    "stars": 50871,
-    "version": "5.108.6",
-    "lastCommit": "2026-12-07T15:40:16Z",
-    "weeklyDownloads": 97304504,
-    "updatedAt": "2026-12-07T19:49:53.502Z"
+    "stars": 50718,
+    "version": "5.108.7",
+    "lastCommit": "2026-12-15T01:25:20Z",
+    "weeklyDownloads": 98235125,
+    "updatedAt": "2026-12-15T02:00:45.762Z"
   },
   "temporal": {
-    "stars": 24929,
-    "version": "v1.32.2",
-    "lastCommit": "2026-12-07T19:49:52Z",
+    "stars": 25070,
+    "version": "v1.32.3",
+    "lastCommit": "2026-12-15T01:51:47Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:27.224Z"
+    "updatedAt": "2026-12-15T02:01:26.985Z"
   },
   "terraform": {
-    "stars": 50522,
+    "stars": 50489,
     "version": "v1.17.3",
-    "lastCommit": "2026-12-07T14:13:24Z",
+    "lastCommit": "2026-12-14T20:00:45Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:47.968Z"
+    "updatedAt": "2026-12-15T02:01:49.827Z"
   },
   "testcontainers": {
-    "stars": 2661,
-    "version": "12.2.2",
-    "lastCommit": "2026-12-07T00:45:03Z",
-    "weeklyDownloads": 12701234,
-    "updatedAt": "2026-12-07T19:51:13.724Z"
+    "stars": 2668,
+    "version": "12.2.3",
+    "lastCommit": "2026-12-15T00:37:34Z",
+    "weeklyDownloads": 12630398,
+    "updatedAt": "2026-12-15T02:02:13.942Z"
   },
   "testing-library": {
-    "stars": 19703,
+    "stars": 19712,
     "version": "16.3.3",
     "lastCommit": "2026-08-27T17:40:18Z",
-    "weeklyDownloads": 107680648,
-    "updatedAt": "2026-12-07T19:51:00.576Z"
+    "weeklyDownloads": 108136497,
+    "updatedAt": "2026-12-15T02:02:00.584Z"
   },
   "threejs": {
-    "stars": 120606,
+    "stars": 121193,
     "version": "0.187.0",
-    "lastCommit": "2026-12-07T19:23:21Z",
-    "weeklyDownloads": 42105880,
-    "updatedAt": "2026-12-07T19:49:48.262Z"
+    "lastCommit": "2026-12-14T20:37:57Z",
+    "weeklyDownloads": 43190771,
+    "updatedAt": "2026-12-15T02:00:39.498Z"
   },
   "tig": {
-    "stars": 13391,
+    "stars": 13397,
     "version": "tig-2.6.1",
-    "lastCommit": "2026-11-11T12:36:48Z",
+    "lastCommit": "2026-12-13T15:28:39Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:40.824Z"
+    "updatedAt": "2026-12-15T02:00:30.792Z"
   },
   "tmux": {
-    "stars": 50899,
-    "version": "3.8",
-    "lastCommit": "2026-12-07T17:20:47Z",
+    "stars": 50912,
+    "version": "3.8a",
+    "lastCommit": "2026-12-14T21:51:25Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:36.138Z"
+    "updatedAt": "2026-12-15T02:00:24.962Z"
   },
   "traefik": {
-    "stars": 66037,
-    "version": "v3.8.1",
-    "lastCommit": "2026-12-07T10:10:08Z",
+    "stars": 65967,
+    "version": "v3.8.2",
+    "lastCommit": "2026-12-14T16:30:09Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:49.591Z"
+    "updatedAt": "2026-12-15T02:01:51.365Z"
   },
   "trivy": {
-    "stars": 40081,
+    "stars": 40224,
     "version": "v0.77.0",
-    "lastCommit": "2026-12-07T13:36:06Z",
+    "lastCommit": "2026-12-14T14:11:17Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:51:09.001Z"
+    "updatedAt": "2026-12-15T02:02:09.487Z"
   },
   "trpc": {
-    "stars": 41054,
-    "version": "11.36.7",
-    "lastCommit": "2026-12-07T08:59:00Z",
-    "weeklyDownloads": 9183366,
-    "updatedAt": "2026-12-07T19:50:16.670Z"
+    "stars": 40945,
+    "version": "11.36.15",
+    "lastCommit": "2026-12-14T18:58:28Z",
+    "weeklyDownloads": 9133389,
+    "updatedAt": "2026-12-15T02:01:15.258Z"
   },
   "trufflehog": {
-    "stars": 29916,
+    "stars": 30066,
     "version": "v3.100.1",
-    "lastCommit": "2026-12-07T19:42:51Z",
+    "lastCommit": "2026-12-15T01:36:52Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:45.621Z"
+    "updatedAt": "2026-12-15T02:00:36.582Z"
   },
   "turborepo": {
-    "stars": 31440,
+    "stars": 31478,
     "version": "2.11.14",
-    "lastCommit": "2026-12-07T19:00:28Z",
-    "weeklyDownloads": 51742446,
-    "updatedAt": "2026-12-07T19:50:54.110Z"
+    "lastCommit": "2026-12-15T01:23:54Z",
+    "weeklyDownloads": 51826522,
+    "updatedAt": "2026-12-15T02:01:56.435Z"
   },
   "turso": {
-    "stars": 17517,
+    "stars": 17474,
     "version": "libsql-server-v0.24.32",
     "lastCommit": "2026-12-07T10:59:20Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:42.601Z"
+    "updatedAt": "2026-12-15T02:01:43.538Z"
   },
   "typeorm": {
-    "stars": 36688,
+    "stars": 36702,
     "version": "1.1.4",
-    "lastCommit": "2026-12-04T12:33:19Z",
-    "weeklyDownloads": 7815943,
-    "updatedAt": "2026-12-07T19:50:44.242Z"
+    "lastCommit": "2026-12-15T00:54:56Z",
+    "weeklyDownloads": 7879243,
+    "updatedAt": "2026-12-15T02:01:45.566Z"
   },
   "typescript": {
-    "stars": 112021,
+    "stars": 112052,
     "version": "7.0.2",
-    "lastCommit": "2026-12-07T19:05:45Z",
-    "weeklyDownloads": 474559949,
-    "updatedAt": "2026-12-07T19:49:51.680Z"
+    "lastCommit": "2026-12-15T00:16:33Z",
+    "weeklyDownloads": 486749011,
+    "updatedAt": "2026-12-15T02:00:43.531Z"
   },
   "typesense": {
-    "stars": 27208,
+    "stars": 27243,
     "version": "v30.2",
-    "lastCommit": "2026-11-27T12:06:31Z",
+    "lastCommit": "2026-12-14T14:01:39Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:41.394Z"
+    "updatedAt": "2026-12-15T02:01:42.069Z"
   },
   "valkey": {
-    "stars": 28053,
-    "version": "9.2.1",
-    "lastCommit": "2026-12-07T12:10:45Z",
+    "stars": 28062,
+    "version": "9.2.2",
+    "lastCommit": "2026-12-14T21:18:09Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:46.531Z"
+    "updatedAt": "2026-12-15T02:01:48.178Z"
   },
   "vault": {
-    "stars": 36613,
+    "stars": 36641,
     "version": "v2.2.2",
-    "lastCommit": "2026-12-05T14:21:17Z",
+    "lastCommit": "2026-12-08T03:13:52Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:50:53.585Z"
+    "updatedAt": "2026-12-15T02:01:55.757Z"
   },
   "vercel-ai-sdk": {
-    "stars": 28432,
-    "version": "7.1.1",
-    "lastCommit": "2026-12-07T19:49:09Z",
-    "weeklyDownloads": 49617335,
-    "updatedAt": "2026-12-07T19:51:20.107Z"
+    "stars": 28559,
+    "version": "7.1.5",
+    "lastCommit": "2026-12-15T00:54:21Z",
+    "weeklyDownloads": 50158134,
+    "updatedAt": "2026-12-15T02:02:20.840Z"
   },
   "vim": {
-    "stars": 41423,
+    "stars": 41373,
     "version": null,
-    "lastCommit": "2026-12-07T19:43:33Z",
+    "lastCommit": "2026-12-14T21:47:05Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:32.342Z"
+    "updatedAt": "2026-12-15T02:00:20.180Z"
   },
   "vite": {
-    "stars": 84507,
-    "version": "8.4.1",
-    "lastCommit": "2026-12-07T15:03:26Z",
-    "weeklyDownloads": 308676042,
-    "updatedAt": "2026-12-07T19:49:46.680Z"
+    "stars": 84498,
+    "version": "8.4.3",
+    "lastCommit": "2026-12-14T17:33:10Z",
+    "weeklyDownloads": 315488186,
+    "updatedAt": "2026-12-15T02:00:37.804Z"
   },
   "vitest": {
-    "stars": 17707,
+    "stars": 17607,
     "version": "5.1.2",
-    "lastCommit": "2026-12-07T08:48:44Z",
-    "weeklyDownloads": 204121175,
-    "updatedAt": "2026-12-07T19:50:55.566Z"
+    "lastCommit": "2026-12-14T13:14:47Z",
+    "weeklyDownloads": 207431893,
+    "updatedAt": "2026-12-15T02:01:57.958Z"
   },
   "vs-code": {
-    "stars": 195758,
-    "version": "1.149.0",
-    "lastCommit": "2026-12-07T19:44:34Z",
+    "stars": 195563,
+    "version": "1.150.0",
+    "lastCommit": "2026-12-15T01:59:57Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:30.518Z"
+    "updatedAt": "2026-12-15T02:00:18.064Z"
   },
   "vscodium": {
-    "stars": 34423,
+    "stars": 34511,
     "version": "1.143.17232",
     "lastCommit": "2026-12-05T16:36:18Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:33.740Z"
+    "updatedAt": "2026-12-15T02:00:21.955Z"
   },
   "vue": {
-    "stars": 55291,
+    "stars": 55167,
     "version": "3.5.47",
-    "lastCommit": "2026-12-07T08:50:53Z",
-    "weeklyDownloads": 28057473,
-    "updatedAt": "2026-12-07T19:49:48.509Z"
+    "lastCommit": "2026-12-15T00:32:28Z",
+    "weeklyDownloads": 28536169,
+    "updatedAt": "2026-12-15T02:00:39.850Z"
   },
   "webpack": {
-    "stars": 66030,
+    "stars": 66025,
     "version": "5.113.0",
-    "lastCommit": "2026-12-07T19:27:46Z",
-    "weeklyDownloads": 77970437,
-    "updatedAt": "2026-12-07T19:49:51.953Z"
+    "lastCommit": "2026-12-15T01:57:13Z",
+    "weeklyDownloads": 77908298,
+    "updatedAt": "2026-12-15T02:00:43.894Z"
   },
   "wezterm": {
-    "stars": 29853,
+    "stars": 29880,
     "version": "20240203-110809-5046fc22",
-    "lastCommit": "2026-12-07T05:13:48Z",
+    "lastCommit": "2026-12-13T14:15:05Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:35.564Z"
+    "updatedAt": "2026-12-15T02:00:24.247Z"
   },
   "windows-terminal": {
-    "stars": 105610,
+    "stars": 105659,
     "version": "v1.25.3131.0",
-    "lastCommit": "2026-12-05T03:23:50Z",
+    "lastCommit": "2026-12-15T01:44:15Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:36.690Z"
+    "updatedAt": "2026-12-15T02:00:25.682Z"
   },
   "zed": {
-    "stars": 96516,
-    "version": "v1.31.0",
-    "lastCommit": "2026-12-07T19:15:51Z",
+    "stars": 96866,
+    "version": "v1.32.0",
+    "lastCommit": "2026-12-14T19:06:31Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:31.112Z"
+    "updatedAt": "2026-12-15T02:00:18.787Z"
   },
   "zellij": {
-    "stars": 36576,
+    "stars": 36610,
     "version": "v0.46.1",
-    "lastCommit": "2026-12-07T16:42:57Z",
+    "lastCommit": "2026-12-14T20:05:45Z",
     "weeklyDownloads": null,
-    "updatedAt": "2026-12-07T19:49:36.424Z"
+    "updatedAt": "2026-12-15T02:00:25.300Z"
   },
   "zod": {
-    "stars": 44652,
+    "stars": 44556,
     "version": "4.6.7",
-    "lastCommit": "2026-12-02T17:10:13Z",
-    "weeklyDownloads": 474030883,
-    "updatedAt": "2026-12-07T19:50:26.380Z"
+    "lastCommit": "2026-12-15T01:04:30Z",
+    "weeklyDownloads": 481556242,
+    "updatedAt": "2026-12-15T02:01:25.899Z"
   },
   "zustand": {
-    "stars": 59239,
+    "stars": 59121,
     "version": "5.1.0",
-    "lastCommit": "2026-12-07T18:43:25Z",
-    "weeklyDownloads": 100461980,
-    "updatedAt": "2026-12-07T19:49:53.227Z"
+    "lastCommit": "2026-12-14T18:42:22Z",
+    "weeklyDownloads": 102592266,
+    "updatedAt": "2026-12-15T02:00:45.424Z"
   }
 }
